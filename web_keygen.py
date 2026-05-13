@@ -3,7 +3,7 @@ import hashlib
 from datetime import datetime, timedelta
 
 # ⚠️ ត្រូវតែជាកូដសម្ងាត់ដូចគ្នានឹង App ធំ
-SECRET_SALT = "Pheak_Recap_Secret_2026_@!"
+SECRET_SALT = "Super_Secret_2026"
 
 # ការកំណត់រចនាបថ Web App
 st.set_page_config(page_title="License Manager", page_icon="🔐", layout="centered")
